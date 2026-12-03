@@ -225,18 +225,18 @@ const CONFIG = {
       desc: 'Research on automated hydroponic monitoring, control, and system optimization.',
     },
     {
-      name: 'Evaluating Prompt Injection Attacks and System-Prompt Hardening in Large Language Models: A Comparative Study of Local and Cloud-Based LLMs',
+      name: 'System-Prompt Hardening Against Single-Turn Jailbreak and Prompt-Injection Attacks: An Evaluation Across Local and Cloud-Hosted LLMs',
       duration: 'Submitted to IEEE Access',
       year: '2026',
       tech: 'Security Research',
       desc: 'Comparative evaluation of prompt injection attacks and system-prompt hardening across local and cloud-based LLMs.',
     },
     {
-      name: 'NephroCareAI for Renal Risk Prediction',
-      duration: 'Manuscript in Preparation',
+      name: 'A Hybrid Rule-Based and Machine Learning Framework for Current Renal Phenotyping and Next-Test Acute Creatinine Rise Forecasting',
+      duration: 'Submitted to CMES',
       year: '2026',
       tech: 'Medical AI',
-      desc: 'Clinical decision-support manuscript focused on kidney disease prediction and interpretation.',
+      desc: 'NephroCareAI study: rule-based renal phenotypes plus machine learning that forecasts an acute creatinine rise at the next lab test.',
     },
   ],
 };
