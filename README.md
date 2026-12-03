@@ -12,6 +12,16 @@ A premium, interactive personal portfolio that lives entirely inside an SSH sess
 - **ASCII Portrait**: Auto-converts images to high-quality ASCII art blocks.
 - **Responsive Layout**: Adapts to terminal window resizing in real-time.
 
+## 🌐 Browser version
+
+The same UI also runs in a web page (xterm.js), so people can open it with a link instead of `ssh`:
+
+```bash
+npm run preview:web
+```
+
+It deploys to Vercel with `vercel.json`. See [DEPLOYMENT.md](./DEPLOYMENT.md).
+
 ## 🚀 Quick Start
 
 ### 1. Installation
@@ -53,7 +63,7 @@ Customize your name, bio, and links in `config/settings.js`. You can change:
 
 ## Deployment
 
-See [DEPLOYMENT.md](./DEPLOYMENT.md) for terminal-style public deployment notes, including the no-pay-for-now option.
+See [DEPLOYMENT.md](./DEPLOYMENT.md): the browser version on Vercel, and how to host the SSH version on Fly.io's Free plan or an Azure for Students VM.
 
 ## 📷 ASCII Converter
 
