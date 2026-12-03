@@ -18,7 +18,7 @@ for (const name of ['xterm-256color', 'xterm.termcap', 'xterm.terminfo']) {
 }
 // Fake terminfo path blessed looks for first.
 vfiles['terminfo/x/xterm-256color'] = vfiles['usr/xterm-256color'];
-for (const name of ['profile.txt', 'profilePic.txt']) {
+for (const name of ['profile.txt', 'profile-26.txt', 'profile-20.txt', 'profile-17.txt', 'profilePic.txt']) {
   const p = path.join(root, 'assets', name);
   if (fs.existsSync(p)) vfiles[`assets/${name}`] = fs.readFileSync(p).toString('base64');
 }

@@ -54,13 +54,25 @@ function tabBarContent(active) {
 // ── Main UI ───────────────────────────────────────────────
 async function createUI(stream, ptyInfo) {
 
-  // Load ASCII portrait — prefer handcrafted profile.txt, fallback to auto-convert
+  const nameArt = makeFiglet(CONFIG.name, CONFIG.figletFont);
+  const nameArtLines = nameArt.split('\n');
+  const nameArtHeight = nameArtLines.length + 1;
+
+  // Load ASCII portrait. assets/profile.txt is the full size; profile-26.txt,
+  // profile-20.txt and profile-17.txt are smaller copies (the number is the
+  // line count). Use the biggest one that fits under the name on this screen.
   const assetsDir = path.join(__dirname, '..', 'assets');
+  const rowsForPortrait = (ptyInfo.rows || 50) - 5 - (nameArtHeight + 2) - 1;
   let profileTxt = path.join(assetsDir, 'profile.txt');
+  for (const size of [26, 20, 17]) {
+    const smaller = path.join(assetsDir, `profile-${size}.txt`);
+    const current = fs.existsSync(profileTxt) ? fs.readFileSync(profileTxt, 'utf8').trimEnd().split('\n').length : 0;
+    if (current > rowsForPortrait && fs.existsSync(smaller)) profileTxt = smaller;
+  }
   if (!fs.existsSync(profileTxt)) {
     profileTxt = path.join(assetsDir, 'profilePic.txt');
   }
-  
+
   let portrait = '';
 
   if (fs.existsSync(profileTxt)) {
@@ -92,10 +104,6 @@ async function createUI(stream, ptyInfo) {
   const PORTRAIT_BOX_WIDTH = PORTRAIT_WIDTH + 2;
   const BIO_LEFT = 2 + PORTRAIT_BOX_WIDTH + 1;
   const BIO_WIDTH = `100%-${BIO_LEFT + 2}`;
-
-  const nameArt = makeFiglet(CONFIG.name, CONFIG.figletFont);
-  const nameArtLines = nameArt.split('\n');
-  const nameArtHeight = nameArtLines.length + 1;
 
   // ── Screen ────────────────────────────────────────────
   const screen = blessed.screen({
