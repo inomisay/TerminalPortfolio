@@ -61,6 +61,27 @@ const CONFIG = {
 
   projects: [
     {
+      name: 'Sip & Six',
+      duration: '11/2026',
+      year: '2026',
+      tech: 'Next.js · Neon Postgres · Neon Auth',
+      desc: 'Party game for adults on a 6x6 grid with two 3D dice: roll, find the square, do what it says. Accounts, saved boards, shared boards and friends.',
+    },
+    {
+      name: 'Tsuzuku',
+      duration: '11/2026',
+      year: '2026',
+      tech: 'Next.js 16 · Neon Postgres · Better Auth · PWA',
+      desc: 'One tracker for anime, manga, manhwa, manhua and novels. Progress, scores, spoiler-safe notes per chapter, new-chapter feed, and it tells you which chapter to read after the anime ends.',
+    },
+    {
+      name: 'Konstel',
+      duration: '11/2026',
+      year: '2026',
+      tech: 'Next.js · Leaflet · Neon Postgres · Web Push',
+      desc: 'Meetup planner for friends: suggest days, times and places, share a link, everyone votes, and it locks in the option that works for all with a countdown, map and calendar file.',
+    },
+    {
       name: 'Novamily',
       duration: '11/2026',
       year: '2026',
