@@ -208,11 +208,11 @@ const CONFIG = {
       desc: 'Machine learning based diagnosis system for Alzheimer\'s disease.',
     },
     {
-      name: 'SafeHaven',
+      name: 'The Safe Haven (group project)',
       duration: '09/2025 - 12/2025',
       year: '2025',
-      tech: 'LLM · Decision Support',
-      desc: 'LLM-based decision support system for disaster response.',
+      tech: 'LLM · Decision Support · Streamlit',
+      desc: 'LLM-based decision support for earthquake disaster response. Demo (sleeps when idle, wakes in about a minute): https://thesafehaven.streamlit.app',
     },
   ],
 
