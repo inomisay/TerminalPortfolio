@@ -238,13 +238,14 @@ const CONFIG = {
       tech: 'Security Research',
       desc: 'Comparative evaluation of prompt injection attacks and system-prompt hardening across local and cloud-based LLMs.',
     },
-    {
-      name: 'A Hybrid Rule-Based and Machine Learning Framework for Current Renal Phenotyping and Next-Test Acute Creatinine Rise Forecasting',
-      duration: 'Submitted to CMES',
-      year: '2026',
-      tech: 'Medical AI',
-      desc: 'NephroCareAI study: rule-based renal phenotypes plus machine learning that forecasts an acute creatinine rise at the next lab test.',
-    },
+    // Hidden for now: going to a different journal. Put the new journal in duration and uncomment.
+    // {
+    // name: 'A Hybrid Rule-Based and Machine Learning Framework for Current Renal Phenotyping and Next-Test Acute Creatinine Rise Forecasting',
+    // duration: 'Submitted to CMES',
+    // year: '2026',
+    // tech: 'Medical AI',
+    // desc: 'NephroCareAI study: rule-based renal phenotypes plus machine learning that forecasts an acute creatinine rise at the next lab test.',
+    // },
   ],
 };
 
