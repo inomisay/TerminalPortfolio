@@ -24,7 +24,7 @@ const CONFIG = {
     { label: 'github', value: 'github.com/inomisay', url: 'https://github.com/inomisay' },
     { label: 'email', value: 'jmvshp@gmail.com', url: 'mailto:jmvshp@gmail.com' },
     { label: 'linkedin', value: 'in/yasamin-valishariatpanahi', url: 'https://linkedin.com/in/yasamin-valishariatpanahi' },
-    { label: 'website', value: 'inomisay.vercel.app', url: 'https://inomisay.vercel.app/' },
+    { label: 'website', value: 'inomisay.pages.dev', url: 'https://inomisay.pages.dev/' },
     { label: 'orcid', value: '0009-0009-6408-8711', url: 'https://orcid.org/0009-0009-6408-8711' },
   ],
 
