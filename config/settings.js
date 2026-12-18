@@ -65,7 +65,7 @@ const CONFIG = {
       duration: '12/2026',
       year: '2026',
       tech: 'Three.js · Web Audio API · Neon Postgres · Neon Auth · PWA',
-      desc: 'A tiny 3D robot companion in the browser: moods, voice, a home island to decorate, outfits, daily gifts, live weather and six languages. Live: https://kibo-robot.vercel.app',
+      desc: 'A tiny 3D robot companion in the browser: moods, voice, a home island to decorate, outfits, daily gifts, live weather and six languages. Live: https://kibo-robot.pages.dev',
     },
     {
       name: 'Sip & Six',
