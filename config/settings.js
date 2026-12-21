@@ -61,6 +61,13 @@ const CONFIG = {
 
   projects: [
     {
+      name: 'The Late Times',
+      duration: '12/2026',
+      year: '2026',
+      tech: 'Telegram Bot API · Cloudflare Workers · D1 · Workers AI',
+      desc: 'A Telegram bot that turns a group chat into a funny newspaper. Friends send stories in private, nobody sees who sent what, and every evening it prints a broadsheet for the group, with a Sunday edition. Eleven languages. Live: https://t.me/LateTimesNewsBot',
+    },
+    {
       name: 'Kibo',
       duration: '12/2026',
       year: '2026',
