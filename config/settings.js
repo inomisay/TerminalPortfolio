@@ -240,10 +240,10 @@ const CONFIG = {
     },
     {
       name: 'System-Prompt Hardening Against Single-Turn Jailbreak and Prompt-Injection Attacks: An Evaluation Across Local and Cloud-Hosted LLMs',
-      duration: 'Submitted to IEEE Access',
+      duration: 'Published · IEEE Access · 12/2026',
       year: '2026',
       tech: 'Security Research',
-      desc: 'Comparative evaluation of prompt injection attacks and system-prompt hardening across local and cloud-based LLMs.',
+      desc: 'Tests a hardened system prompt (CyberSec ArcShield) against 3,200 jailbreak and prompt-injection attacks on eleven local and cloud-hosted LLMs; attack success fell from 9.84% to 2.26%. Open access: https://doi.org/10.1109/ACCESS.2026.3766009',
     },
     // Hidden for now: going to a different journal. Put the new journal in duration and uncomment.
     // {
