@@ -233,7 +233,7 @@ const CONFIG = {
   publications: [
     {
       name: 'A Two-Stage Unsupervised–Supervised Learning Framework Based on the OPTICS Clustering Algorithm for Monitoring Baby Sun Rose (Mesembryanthemum cordifolium) Plants in a Deep-Water Culture Hydroponic System Using Arduino Sensor Data',
-      duration: 'Ready to be Published · DergiPark',
+      duration: 'Accepted, in press · Journal of Agricultural Sciences (Tarım Bilimleri Dergisi)',
       year: '2026',
       tech: 'Research Paper',
       desc: 'Research on automated hydroponic monitoring, control, and system optimization.',
