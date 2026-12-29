@@ -68,6 +68,13 @@ const CONFIG = {
       desc: 'Make a Jujutsu Kaisen hand sign at your webcam, hold it, and the domain opens on screen. Six domains and Megumi\'s nine shikigami, hand tracking right in the browser, and you can move around it with your hands alone. Started as a Python and OpenCV app. Unofficial fan project. Live: https://jjk-domain-expansion.pages.dev',
     },
     {
+      name: 'Command Deck',
+      duration: '12/2026',
+      year: '2026',
+      tech: 'Telegram Bot API · Discord · Cloudflare Workers · D1 · Workers AI',
+      desc: 'Guild manager for my Galactic Frontier guild on Telegram and Discord as one system: members join with a profile screenshot that AI reads, officers run events, scores, ranks, warnings and bans, and the bot posts rankings and reminders in five languages. Private officer website and a small OCR tool for the game lists. Live: https://commanddeck-bot.pages.dev',
+    },
+    {
       name: 'The Late Times',
       duration: '12/2026',
       year: '2026',
