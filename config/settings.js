@@ -61,6 +61,13 @@ const CONFIG = {
 
   projects: [
     {
+      name: 'Domain Expansion',
+      duration: '03/2026 - 12/2026',
+      year: '2026',
+      tech: 'MediaPipe Hands · JavaScript · Canvas · Cloudflare Pages',
+      desc: 'Make a Jujutsu Kaisen hand sign at your webcam, hold it, and the domain opens on screen. Six domains and Megumi\'s nine shikigami, hand tracking right in the browser, and you can move around it with your hands alone. Started as a Python and OpenCV app. Unofficial fan project. Live: https://jjk-domain-expansion.pages.dev',
+    },
+    {
       name: 'The Late Times',
       duration: '12/2026',
       year: '2026',
