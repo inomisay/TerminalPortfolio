@@ -26,6 +26,8 @@ const CONFIG = {
     { label: 'linkedin', value: 'in/yasamin-valishariatpanahi', url: 'https://linkedin.com/in/yasamin-valishariatpanahi' },
     { label: 'website', value: 'inomisay.pages.dev', url: 'https://inomisay.pages.dev/' },
     { label: 'orcid', value: '0009-0009-6408-8711', url: 'https://orcid.org/0009-0009-6408-8711' },
+    { label: 'scholar', value: 'Google Scholar', url: 'https://scholar.google.com/citations?user=CXdL4BEAAAAJ' },
+    { label: 'ai lounge', value: '@inomisay', url: 'https://ai.lounge.ai/r/@inomisay' },
   ],
 
   work: [
