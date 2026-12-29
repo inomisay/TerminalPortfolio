@@ -124,11 +124,11 @@ const CONFIG = {
       desc: 'Windows tray app for converting files without opening anything: drag a file, hold Shift, let go, and pick a format from a ring. Images, video, audio and PDF, all converted locally.',
     },
     {
-      name: 'CampusAI (CampusMate v2)',
+      name: 'CampusAI',
       duration: '10/2026',
       year: '2026',
       tech: 'Next.js · Supabase · RAG · LLM',
-      desc: 'Upgraded version of CampusMate: answers student questions about registration, rules, deadlines and campus services from university documents, citing the document and page, in many languages.',
+      desc: 'Upgraded version of CampusMate: answers student questions about registration, rules, deadlines and campus services from university documents, citing the document and page, in many languages. Earlier version: CampusMate (09/2025), an LLM student assistant with Retrieval-Augmented Generation.',
     },
     {
       name: 'Ryomen Sukuna',
@@ -213,13 +213,6 @@ const CONFIG = {
       year: '2025',
       tech: 'ML · Clinical Decision Support',
       desc: 'Completed AI-based kidney disease decision support system; maintained with model, interface, and research updates.',
-    },
-    {
-      name: 'CampusMate',
-      duration: '09/2025 - 06/2026',
-      year: '2025',
-      tech: 'LLM · AI Assistant',
-      desc: 'AI-powered student assistant project.',
     },
     {
       name: 'AlzheimerDx',
